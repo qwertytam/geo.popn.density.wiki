@@ -40,3 +40,6 @@
 - https://rfortherestofus.com/2019/11/how-to-make-beautiful-tables-in-r/
 - https://glin.github.io/reactable/index.html
 - https://scales.r-lib.org/reference/index.html#transformations
+- https://glin.github.io/reactable/index.html
+- https://glin.github.io/reactable/articles/womens-world-cup/womens-world-cup.html
+- https://github.com/glin/reactable/blob/main/vignettes/womens-world-cup/womens-world-cup.Rmd
