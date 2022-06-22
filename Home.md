@@ -13,6 +13,9 @@
 #### Bugs/issues
 - https://github.com/r-lib/usethis/issues/898
 
+#### Tidycensus
+- [Tidycensus online book using US census data](https://walker-data.com/census-r/)
+
 #### Tidyverse
 - https://style.tidyverse.org/error-messages.html
 
