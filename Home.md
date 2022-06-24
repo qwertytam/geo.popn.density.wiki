@@ -34,6 +34,13 @@
 - https://dplyr.tidyverse.org/articles/programming.html#eliminating-r-cmd-check-notes
 - https://www.r-bloggers.com/2019/07/bang-bang-how-to-program-with-dplyr/
 
+#### tigris
+- [Package documentation](https://rdrr.io/cran/tigris/man/)
+- [Package repo](https://github.com/walkerke/tigris)
+
+#### sf
+- [Merging sf objects](https://www.jla-data.net/eng/merging-geometry-of-sf-objects-in-r/)
+
 ### Pretty tables and charts
 #### ggplot2
 - https://ggplot2-book.org/scale-colour.html
