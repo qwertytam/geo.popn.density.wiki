@@ -39,7 +39,10 @@
 - [Package repo](https://github.com/walkerke/tigris)
 
 #### sf
+- [Repo home page](https://r-spatial.github.io/sf/)
 - [Merging sf objects](https://www.jla-data.net/eng/merging-geometry-of-sf-objects-in-r/)
+- https://stackoverflow.com/questions/68808238/how-to-fix-spherical-geometry-errors-caused-by-conversion-from-geos-to-s2
+- [Cheatsheet](https://github.com/rstudio/cheatsheets/blob/main/sf.pdf)
 
 ### Pretty tables and charts
 #### ggplot2
