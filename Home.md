@@ -1,3 +1,9 @@
+### Other People's Adventures in Population Density
+- https://twitter.com/undertheraedar/status/1624767432261771266
+- https://www.statsmapsnpix.com/2023/02/the-most-densely-populated-square-km-in.html
+
+
+
 ### General R
 - https://grasshoppermouse.github.io/posts/2017-10-18-put-your-data-in-an-r-package/
 - https://usethis.r-lib.org/reference/use_data.html
